@@ -40,6 +40,7 @@ If you want to link to a youtube video, use this: https://githubvideo.com/
 To link to another file, use either a direct link by copying the url or a relative link. Example, if I want to link to the rickroll source from Responses/GetLost/Raster.md I must go up two levels to where the Sources folder lives, then go in to Sources to the RickRoll.md:
 
 ``[Watch This](../../Sources/RickAstley/RickRoll.md)``
+
 Or go direct:
 
 ``[Watch This](https://github.com/nafrondel/argutrantative/blob/main/Sources/RickRoll.md)``
