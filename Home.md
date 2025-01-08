@@ -8,11 +8,11 @@ File names and folder names should contain no spaces e.g. "What is a woman" -> "
 All files should end in .md e.g. "WhatIsAWoman.md". This is to allow us to use the readme markup and link to other pages.
 
 Structure:
-* Arguments: These are the positions and talking points e.g. "What is a woman?"
-**  Headline/Subargument e.g. "What is a woman?" in the context of sports is WhatIsAWoman/InSport
-- Responses: This is an archive of responses. These should be grouped by category of response followed by a unique name e.g. Category "Get Lost" containing "Get Wrecked" and "Rick Rolled". Where available, these should link to sources. e.g. Rick Rolled should link to the Rick Roll source.
-- Sources: This is an archive of sources. Each source should contain a summary of the source along with a publicly usable link to the source. If a public link is unavailable, an extended summary should be provided such as key findings and statistics along with a citation.
--- Sources should be grouped by author followed by title
+Arguments: These are the positions and talking points e.g. "What is a woman?"
+* Headline/Subargument e.g. "What is a woman?" in the context of sports is WhatIsAWoman/InSport
+Responses: This is an archive of responses. These should be grouped by category of response followed by a unique name e.g. Category "Get Lost" containing "Get Wrecked" and "Rick Rolled". Where available, these should link to sources. e.g. Rick Rolled should link to the Rick Roll source.
+Sources: This is an archive of sources. Each source should contain a summary of the source along with a publicly usable link to the source. If a public link is unavailable, an extended summary should be provided such as key findings and statistics along with a citation.
+* Sources should be grouped by author followed by title
 
 Arguments may link to multiple responses
 Responses may link to multiple sources
@@ -23,13 +23,11 @@ Arguments -> Responses -> Sources
 
 Example:
 
-- Arguments/WhatIsAWoman ->
--- Responses/GetLost/GetWrecked
--- Responses/GetLost/Raster -> 
---- Sources/RickAstley/RickRoll
--- Responses/WomanDefined
--- Responses/Youtube/WhatIsAWoman ->
---- Sources/Critfacts/DefineWoman
+Arguments/WhatIsAWoman ->
+- Responses/GetLost/GetWrecked
+- Responses/GetLost/Raster -> Sources/RickAstley/RickRoll
+- Responses/WomanDefined
+- Responses/Youtube/WhatIsAWoman -> Sources/Critfacts/DefineWoman
 
 If you want to link to a youtube video, use this: https://githubvideo.com/
 
