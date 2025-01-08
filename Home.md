@@ -1,13 +1,17 @@
 Welcome to the argutrantative wiki!
 
 This is a place to dump takedowns and sources for common anti-trans talking points.
+
 If git and this set up is too scary for you, dump your ideas in the wiki or post an issue https://github.com/nafrondel/argutrantative/issues/new
+
 This is structured to allow responses to be formulated independently of the arguments. Where two arguments merit the same response, they can link to the same response rather than requiring a brand new response to be formulated for each.
 
 File names and folder names should contain no spaces e.g. "What is a woman" -> "WhatIsAWoman". This is to make linking easier!
+
 All files should end in .md e.g. "WhatIsAWoman.md". This is to allow us to use the readme markup and link to other pages.
 
 Structure:
+
 Arguments: These are the positions and talking points e.g. "What is a woman?"
 * Headline/Subargument e.g. "What is a woman?" in the context of sports is WhatIsAWoman/InSport
 
@@ -40,7 +44,8 @@ Or go direct:
 The relative is preferred as it means you can take a copy of this whole repository and not rely on mine existing.
 
 And finally, if you really must move something, leave behind a file linking to the new location, or suffer my wrath if you haven't changed all references to it!
+
 e.g.:
-Moving Sources/RickRoll.md to Sources/RickAstley/RickRoll.md
-Sources/RickRoll.md should now contain a link to the new location:
+
+Moving Sources/RickRoll.md to Sources/RickAstley/RickRoll.md. Sources/RickRoll.md should now contain a link to the new location:
 ``[Moved to](../../Sources/RickAstley/RickRoll.md)``
